@@ -1,0 +1,6 @@
+duckdb
+sqlglot
+pandas
+numpy
+matplotlib
+notebook
